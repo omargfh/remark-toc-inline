@@ -1,0 +1,48 @@
+{
+    "name": "remark-toc-inline",
+    "version": "1.0.0",
+    "description": "Remark plugin to add per-page TOC options with inline configuration",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "type": "module",
+    "scripts": {
+        "build": "tsc",
+        "prepublishOnly": "npm run build",
+        "test": "vitest run",
+        "test:watch": "vitest"
+    },
+    "keywords": [
+        "remark",
+        "remark-plugin",
+        "toc",
+        "table-of-contents",
+        "markdown",
+        "inline",
+        "configuration"
+    ],
+    "author": "",
+    "license": "MIT",
+    "peerDependencies": {
+        "remark-toc": "^9.0.0"
+    },
+    "devDependencies": {
+        "@types/mdast": "^4.0.4",
+        "@types/node": "^20.0.0",
+        "remark-parse": "^11.0.0",
+        "remark-stringify": "^11.0.0",
+        "remark-toc": "^9.0.0",
+        "typescript": "^5.0.0",
+        "unified": "^11.0.0",
+        "vitest": "^1.0.0"
+    },
+    "dependencies": {
+        "unist-util-visit": "^5.0.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": ""
+    },
+    "files": [
+        "dist"
+    ]
+}
